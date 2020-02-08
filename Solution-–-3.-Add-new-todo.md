@@ -4,6 +4,10 @@ Implement a feature to add a new todo.
 
 ## Hints
 
+- Create an `async` callback function `onAdd`
+- Create a `NewTodoForm` component
+- Pass `onAdd` as a prop to `NewTodoForm` to be executed `onSubmit` of a `form` element
+
 ## Code snippets
 
 Todo.js
@@ -11,6 +15,19 @@ Todo.js
 import NewTodoForm from './NewTodoForm';
 
 // ...
+
+  async function onAdd(val) {
+    try {
+      const todo = {
+        title: val,
+        completed: false
+      };
+      const response = await TodoService.post(todo);
+      setTodos([...todos, response.data]);
+    } catch (error) {
+      toastr.error(error);
+    }
+  }
 
   return (
     <section>
