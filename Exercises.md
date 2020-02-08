@@ -4,7 +4,7 @@
 
 [3. Add new todo](https://github.com/kylebustard/todomvc-react/wiki/3.-Add-new-todo)
 
-[4. Toggle todo status](https://github.com/kylebustard/todomvc-react/wiki/4.-Toggle-todo)
+[4. Toggle todo status](https://github.com/kylebustard/todomvc-react/wiki/4.-Toggle-todo-status)
 
 [5. Filter todos](https://github.com/kylebustard/todomvc-react/wiki/5.-Filter-todos)
 
