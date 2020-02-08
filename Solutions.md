@@ -2,9 +2,9 @@
 
 [Solutions – 2. Show todos](https://github.com/kylebustard/todomvc-react/wiki/Solution-%E2%80%93-2.-Show-todos)
 
-[Solutions – 3. Add new todo](https://github.com/kylebustard/todomvc-react/wiki/3.-Add-new-todo)
+[Solutions – 3. Add new todo](https://github.com/kylebustard/todomvc-react/wiki/Solution-%E2%80%93-3.-Add-new-todo)
 
-[Solutions – 4. Toggle todo status](https://github.com/kylebustard/todomvc-react/wiki/4.-Toggle-todo)
+[Solutions – 4. Toggle todo status](https://github.com/kylebustard/todomvc-react/wiki/Solution-%E2%80%93-4.-Toggle-todo)
 
 [Solutions – 5. Filter todos](https://github.com/kylebustard/todomvc-react/wiki/Solution-%E2%80%93-5.-Filter-todos)
 
