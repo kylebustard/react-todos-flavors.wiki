@@ -1,1 +1,1 @@
-[git branches](https://github.com/kylebustard/todomvc-react/wiki/git-branches)
+[Home](https://github.com/kylebustard/todomvc-react/wiki)
